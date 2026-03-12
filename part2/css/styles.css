@@ -75,14 +75,13 @@ footer img {
 
 .event-block {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 2em;
 }
 
 .featured {
     grid-column: 1 / -1;
     display: grid;
-    /* grid-template-columns: 1fr 1fr; */
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     text-align: center;
 }
